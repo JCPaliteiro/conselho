@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:url" content="https://conselho.joaopaliteiro.com/">
+<meta property="og:image" content="https://conselho.joaopaliteiro.com/capa-v1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" type="image/png" href="favicon.png">
+<title>Serão com o Conselho Cármico · 30 de dezembro · O teu Avanço na Luz</title>
+<meta name="description" content="Serão com o Conselho Cármico com João Carlos Paliteiro · BEYOND. A última reunião do ano: rever o caminho e decidir o novo ano a partir da Presença. Quarta, 30 de dezembro, 19h–23h, online pelo Zoom.">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Serão com o Conselho Cármico · O teu Avanço na Luz">
+<meta property="og:description" content="A última reunião do ano na Sala do Conselho: o ano em revista e o novo ano decidido por ti, em Paz. Qua 30 dez · 19h–23h · Zoom.">
+<meta name="theme-color" content="#3E2C63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cinzel:wght@500;600&family=Jost:wght@400;500;600&display=swap">
+<style>
+/* Serão com o Conselho Cármico · landing v1 (rascunho, 24 nov 2026)
+   Esqueleto e tipografia da família BEYOND (Divine Spaces™ / NÓS SOMOS): Cormorant Garamond + Cinzel + Jost.
+   Cor própria: a Sala do Conselho à noite — ametista, misericórdia e ouro; os Sete Raios em volta de uma chama. */
+:root{
+  --cream:#F5F2F8; --cream-deep:#EAE4F1; --card:#FFFFFF;
+  --ink:#231C33; --ink-soft:#5B5270;
+  --indigo:#3E2C63; --indigo-soft:#5B4689;
+  --gold:#C9A063; --gold-deep:#8a6a2f; --accent:#8B6BB8;
+  --line:#E2DAEC; --night:#33244F; --night-ink:#F6F1FB; --night-soft:#D6CBE6;
+  --glow1:rgba(139,107,184,.16); --glow2:rgba(201,160,99,.12);
+  --h1grad:linear-gradient(100deg,#3E2C63 10%,#5B4689 50%,#8a6a2f 95%);
+  --tgrad:linear-gradient(180deg,#8B6BB8,#C9A063);
+  --btngrad:linear-gradient(100deg,#5B4689,#3E2C63); --btnshadow:rgba(62,44,99,.28);
+  --shadow:0 16px 40px rgba(62,44,99,.10);
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --caps:"Cinzel",Georgia,serif;
+  --sans:"Jost","Segoe UI",system-ui,sans-serif;
+  --rays-o:220px 250px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.65;background-color:var(--cream);
+  background-image:
+    radial-gradient(ellipse 900px 520px at 10% -8%, var(--glow1), transparent 60%),
+    radial-gradient(ellipse 800px 600px at 100% 14%, rgba(201,160,99,.13), transparent 55%),
+    radial-gradient(ellipse 1000px 700px at 50% 115%, var(--glow2), transparent 60%),
+    linear-gradient(180deg,var(--cream),#FDFCFB 30%,var(--cream) 70%,var(--cream-deep));}
+.wrap{max-width:900px;margin:0 auto;padding-left:max(22px, env(safe-area-inset-left, 0px));padding-right:max(22px, env(safe-area-inset-right, 0px));padding-block:28px 40px}
+a{color:var(--indigo)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.eyebrow{font-family:var(--caps);font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);display:flex;align-items:center;justify-content:center;gap:10px;text-align:center}
+.eyebrow::before,.eyebrow::after{content:"";width:28px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.eyebrow::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.draft{background:#fff8e6;border:1px dashed var(--gold);color:var(--gold-deep);font-size:15px;text-align:center;border-radius:12px;padding:8px 14px;margin-bottom:18px}
+
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:10px;align-items:center;margin-top:8px}
+.hero>div{min-width:0}
+.logo{width:200px;height:auto;display:block;margin:0 0 30px}
+.badge{display:inline-block;font-family:var(--caps);font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--indigo);border:1px solid var(--line);border-radius:999px;padding:8px 18px;background:rgba(255,255,255,.75)}
+.kicker{font-family:var(--serif);font-size:clamp(1.1rem,2.6vw,1.35rem);letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);margin:22px 0 -2px}
+h1{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(2.6rem,7vw,4.2rem);line-height:1.04;margin:6px 0 0;
+  background:var(--h1grad);-webkit-background-clip:text;background-clip:text;color:transparent;text-wrap:balance}
+.subtitle{font-family:var(--serif);font-weight:600;font-size:clamp(1.4rem,3.8vw,1.8rem);line-height:1.25;color:var(--indigo);margin:12px 0 0;text-wrap:balance}
+.lema{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.12rem;line-height:1.5;color:var(--ink-soft);max-width:30rem;margin:14px 0 0;border-left:2px solid var(--gold);padding-left:14px}
+.lema span{display:block;font-style:normal;font-family:var(--sans);font-size:.8rem;letter-spacing:.06em;color:var(--gold-deep);margin-top:4px}
+.when{display:grid;gap:4px;margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 22px;box-shadow:var(--shadow);max-width:430px}
+.when b{font-family:var(--serif);font-size:1.45rem;font-weight:600;color:var(--indigo);line-height:1.25}
+.when small{font-size:16px;color:var(--ink-soft)}
+.hero-btn{margin-top:24px}
+.scene{width:100%;max-width:440px;height:auto;justify-self:center;display:block}
+@media (prefers-reduced-motion:no-preference){
+  .scene .ring{animation:breathe 8s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+  .scene .ring.d2{animation-delay:-2.6s}.scene .ring.d3{animation-delay:-5.2s}
+  .scene .tw{animation:tw 5s ease-in-out infinite}.scene .tw.b{animation-delay:-2s}.scene .tw.c{animation-delay:-3.4s}
+  .scene .rays{animation:spin 120s linear infinite;transform-origin:var(--rays-o,260px 330px)}
+}
+@keyframes breathe{0%,100%{opacity:.35;transform:scale(.97)}50%{opacity:.85;transform:scale(1.03)}}
+@keyframes tw{50%{opacity:.25}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:700px){.hero{grid-template-columns:1fr}.scene{max-width:300px;margin-top:6px}}
+
+section{margin-top:64px}
+.section-head{text-align:center;margin-bottom:26px}
+.section-head .eyebrow{margin-bottom:10px}
+h2{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.7rem,4.4vw,2.3rem);line-height:1.2;text-align:center;margin:0;color:var(--indigo);text-wrap:balance}
+h3{text-wrap:balance}
+.note{text-align:center;font-size:16px;color:var(--gold-deep);margin:8px auto 0;max-width:60ch}
+.lead{max-width:640px;margin:0 auto 14px;text-align:center;color:var(--ink-soft)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px clamp(20px,4vw,40px);box-shadow:var(--shadow)}
+.card p{margin:0 0 14px;color:var(--ink-soft)}
+.card p:last-child{margin-bottom:0}
+.card strong{color:var(--indigo);font-weight:600}
+.verse{font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1.35;color:var(--indigo)!important;text-align:center}
+
+.channel{text-align:center;max-width:720px;margin:0 auto}
+.channel p{font-family:var(--serif);font-size:clamp(1.15rem,2.2vw,1.35rem);line-height:1.55;color:var(--indigo);margin:0}
+.channel em{color:var(--accent)}
+.channel cite{display:block;font-style:normal;font-family:var(--caps);font-size:13.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-deep);margin-top:16px}
+
+.teaching{max-width:660px;margin:26px auto 0;border-left:3px solid;border-image:var(--tgrad) 1;padding:6px 0 6px 24px}
+.teaching p{font-family:var(--serif);font-size:1.4rem;line-height:1.42;margin:0 0 10px;color:var(--indigo)}
+.teaching cite{display:block;font-style:normal;font-size:15px;color:var(--ink-soft)}
+
+.isnot{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.isnot>div{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;box-shadow:var(--shadow)}
+.isnot h3{font-family:var(--caps);font-size:14.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--indigo);margin:0 0 10px}
+.isnot ul{margin:0;padding-left:0;list-style:none;color:var(--ink-soft);font-size:16.5px}
+.isnot li{margin-bottom:9px;padding-left:24px;position:relative}
+.isnot .yes li::before{content:"✦";position:absolute;left:0;color:var(--gold);font-size:12px;top:5px}
+.isnot .no{background:rgba(255,255,255,.6);box-shadow:none}
+.isnot .no li::before{content:"—";position:absolute;left:0;color:var(--ink-soft)}
+@media (max-width:640px){.isnot{grid-template-columns:1fr}}
+
+.who{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;max-width:760px;margin:0 auto;padding:0}
+.who li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-family:var(--serif);font-style:italic;font-size:1.2rem;line-height:1.4;color:var(--indigo)}
+@media (max-width:640px){.who{grid-template-columns:1fr}}
+
+.flow{display:grid;gap:14px;counter-reset:f}
+.step{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow)}
+.step>div{min-width:0}
+.step .n{font-family:var(--serif);font-style:italic;font-size:2.3rem;line-height:1;color:var(--accent);text-align:center}
+.step h3{font-family:var(--caps);font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--indigo);margin:2px 0 6px}
+.step p{margin:0;font-size:16.5px;color:var(--ink-soft)}
+.step q{font-family:var(--serif);font-style:italic;font-size:1.12rem;color:var(--indigo);quotes:"«" "»"}
+
+.mentors{text-align:center;color:var(--ink-soft);max-width:680px;margin:0 auto;line-height:1.9}
+.mentors b{color:var(--indigo);font-weight:500}
+
+.benefits{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;max-width:720px;margin:0 auto;padding:0}
+@media (max-width:640px){.benefits{grid-template-columns:1fr}}
+.benefits li{list-style:none;color:var(--ink-soft);font-size:16.5px;padding-left:22px;position:relative}
+.benefits li::before{content:"✦";position:absolute;left:0;color:var(--gold);font-size:12px;top:5px}
+
+.bonus-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.bonus-list li{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:17px;color:var(--ink-soft);box-shadow:var(--shadow)}
+.bonus-list li>span:last-child{min-width:0}
+.bonus-list .ic{font-family:var(--serif);font-style:italic;color:var(--gold-deep);font-size:1.25rem;line-height:1.2;flex-shrink:0}
+.bonus-list b{color:var(--indigo);font-weight:600}
+
+.night{background:var(--night);color:var(--night-ink);border-radius:22px;padding:34px clamp(20px,4vw,42px);box-shadow:var(--shadow)}
+.night .eyebrow{color:#ecd9ae}
+.night h2{color:var(--night-ink)}
+.night p{color:var(--night-soft)}
+.night .verse{color:#f3e3bf!important}
+.night .teaching{border-image:linear-gradient(180deg,#ecd9ae,#c9a063) 1}
+.night .teaching p{color:var(--night-ink)}
+.night .teaching cite{color:var(--night-soft)}
+.combo-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin:22px 0 6px}
+.combo-grid>div{min-width:0;background:rgba(255,255,255,.07);border:1px solid rgba(236,217,174,.35);border-radius:16px;padding:18px 20px}
+.combo-grid .plus{background:none;border:0;padding:0;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:2.2rem;color:#ecd9ae}
+.combo-grid .k{font-family:var(--caps);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#ecd9ae}
+.combo-grid h3{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.45rem;color:var(--night-ink);margin:4px 0 4px;line-height:1.2}
+.combo-grid p{margin:0;font-size:16px}
+@media (max-width:640px){.combo-grid{grid-template-columns:1fr}.combo-grid .plus{font-size:1.8rem}}
+
+.pgroup{border:1px solid var(--line);border-radius:22px;padding:22px clamp(14px,3vw,24px) 26px;background:rgba(255,255,255,.55);margin-top:18px}
+.phead{text-align:center;margin-bottom:18px}
+.pbadge{display:inline-block;font-family:var(--caps);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#FFFDF7;background:var(--indigo);border-radius:999px;padding:5px 14px}
+.pbadge.gold{background:var(--gold-deep)}
+.ptitle{font-family:var(--caps);font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--indigo);text-align:center;margin:10px 0 2px}
+.pref{margin:0;font-size:15.5px;color:var(--ink-soft)}
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.price-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 16px;text-align:center;box-shadow:var(--shadow)}
+.price-card.featured{border-color:var(--gold);background:#FFFDF7;transform:translateY(-4px)}
+.price-card.expired{display:none}
+.price-card.later{background:rgba(255,255,255,.6);box-shadow:none}
+.price-card.later .amount{color:var(--indigo-soft)}
+.price-card.later .buy-btn{display:none}
+.price-card .next{display:none;font-family:var(--caps);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-deep);margin-top:12px}
+.price-card.later .next{display:block}
+.price-card .tag{font-family:var(--caps);font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--indigo-soft);margin-bottom:8px}
+.price-card .amount{font-family:var(--serif);font-style:italic;font-size:2.4rem;color:var(--indigo);line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.price-card .save{font-size:16px;color:var(--gold-deep);margin-top:4px;font-weight:600}
+.price-card .until{font-size:15.5px;color:var(--ink-soft);margin-top:8px}
+.buy-btn,.btn{display:inline-block;margin-top:16px;font-family:var(--sans);font-size:16px;font-weight:600;letter-spacing:.02em;color:#FFFDF7;background:var(--btngrad);padding:13px 26px;border-radius:999px;text-decoration:none;box-shadow:0 8px 22px var(--btnshadow)}
+.btn{font-size:17px;padding:16px 32px}
+.night .btn{background:linear-gradient(100deg,#d9b877,#b48a45);color:#221a10;box-shadow:none}
+
+.friends{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px clamp(18px,4vw,30px);margin-top:18px;box-shadow:var(--shadow)}
+.friends>div{min-width:0}
+.friends svg{width:80px;height:80px}
+.friends h3{font-family:var(--serif);font-style:italic;font-size:1.55rem;font-weight:500;color:var(--indigo);margin:0 0 6px}
+.friends p{margin:0 0 6px;color:var(--ink-soft);font-size:16.5px}
+.friends b{color:var(--indigo)}
+@media (max-width:520px){.friends{grid-template-columns:1fr;text-align:center}.friends svg{margin:0 auto}}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2>*{min-width:0}
+@media (max-width:640px){.grid2{grid-template-columns:1fr}}
+.fine-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:var(--shadow)}
+.fine-card h4{font-family:var(--caps);font-size:14.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 8px}
+.fine-card p{margin:0 0 10px;font-size:16px;color:var(--ink-soft)}
+
+details{border-top:1px solid var(--line);padding-block:16px}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-family:var(--serif);font-size:1.35rem;color:var(--indigo);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--gold-deep)}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--ink-soft)}
+
+.cta{text-align:center;background:var(--cream-deep);border:1px solid #E4C98A;border-radius:22px;padding:44px clamp(20px,5vw,52px);box-shadow:var(--shadow)}
+.cta .lead{margin-bottom:6px}
+footer{margin-top:60px;text-align:center;padding-top:30px;border-top:1px solid var(--line)}
+footer .sig{font-family:var(--serif);font-style:italic;font-size:1.45rem;color:var(--gold-deep)}
+footer .meta{margin:10px auto 0;font-size:15px;color:var(--ink-soft);max-width:620px}
+footer img{width:150px;height:auto;margin:22px auto 0;display:block}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scene *{animation:none!important}}
+
+.kicker{background:var(--h1grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:600;width:max-content;max-width:100%}
+</style>
+<script src="pixel.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <img class="logo" src="logo-horizontal.png" alt="BEYOND — Academia de Evolução Divina" width="560" height="145">
+      <span class="badge">Workshop online · 4 horas</span>
+      <p class="kicker">Serão com o</p>
+      <h1>Conselho Cármico</h1>
+      <p class="subtitle">O teu Avanço na Luz</p>
+      <p class="lema">«…a oportunidade de revermos e reescrevermos a nossa história, o nosso caminho, a nossa trajetória na Terra…»<span>— João Carlos Paliteiro</span></p>
+      <div class="when">
+        <b>Quarta, 30 de dezembro</b>
+        <small>19h – 23h (Lisboa) · a última reunião do ano · online pelo Zoom</small>
+      </div>
+      <div class="hero-btn"><a class="btn" href="#precos">Quero entrar no novo ano em Luz</a></div>
+    </div>
+    <!-- A Sala do Conselho: arco de colunas, os Sete Raios em círculo à volta de uma chama dourada; o Campo respira em anéis -->
+    <svg class="scene" viewBox="0 0 440 460" role="img" aria-label="Sala do Conselho com sete luzes em círculo à volta de uma chama dourada">
+      <defs>
+        <radialGradient id="hall" cx="50%" cy="55%" r="80%"><stop offset="0" stop-color="#5b4689"/><stop offset=".6" stop-color="#3a2a5e"/><stop offset="1" stop-color="#251a40"/></radialGradient>
+        <radialGradient id="flame" cx="50%" cy="60%" r="50%"><stop offset="0" stop-color="#fff4dc"/><stop offset=".5" stop-color="#f1c98a"/><stop offset="1" stop-color="#c9a063" stop-opacity="0"/></radialGradient>
+        <linearGradient id="col" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a3872"/><stop offset=".5" stop-color="#6a56a0"/><stop offset="1" stop-color="#4a3872"/></linearGradient>
+        <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e2150"/><stop offset="1" stop-color="#1e1536"/></linearGradient>
+        <clipPath id="arch2"><path d="M30 440 L30 190 A190 190 0 0 1 410 190 L410 440 Z"/></clipPath>
+      </defs>
+      <path d="M30 440 L30 190 A190 190 0 0 1 410 190 L410 440 Z" fill="#EAE4F1"/>
+      <g clip-path="url(#arch2)">
+        <rect width="440" height="460" fill="url(#hall)"/>
+        <g class="rays" opacity=".18" stroke="#f3d9a6" stroke-width="1.1">
+          <line x1="220" y1="250" x2="220" y2="20"/><line x1="220" y1="250" x2="420" y2="90"/><line x1="220" y1="250" x2="20" y2="90"/>
+          <line x1="220" y1="250" x2="330" y2="30"/><line x1="220" y1="250" x2="110" y2="30"/>
+        </g>
+        <g fill="url(#col)">
+          <rect x="52" y="150" width="22" height="270" rx="4"/><rect x="104" y="128" width="20" height="292" rx="4"/>
+          <rect x="316" y="128" width="20" height="292" rx="4"/><rect x="366" y="150" width="22" height="270" rx="4"/>
+        </g>
+        <path d="M0 360 L440 360 L440 460 L0 460 Z" fill="url(#floor)"/>
+        <ellipse cx="220" cy="362" rx="150" ry="26" fill="none" stroke="#f3d9a6" stroke-opacity=".45"/>
+        <circle class="ring" cx="220" cy="250" r="62" fill="none" stroke="#f3d9a6" stroke-opacity=".5"/>
+        <circle class="ring d2" cx="220" cy="250" r="100" fill="none" stroke="#f3d9a6" stroke-opacity=".32"/>
+        <circle class="ring d3" cx="220" cy="250" r="140" fill="none" stroke="#f3d9a6" stroke-opacity=".2"/>
+        <g>
+          <circle cx="220" cy="160" r="9" fill="#7aa7e0"/><circle cx="290" cy="194" r="9" fill="#f1d36b"/><circle cx="308" cy="270" r="9" fill="#f2a7c0"/>
+          <circle cx="262" cy="330" r="9" fill="#f4f1ea"/><circle cx="178" cy="330" r="9" fill="#7fc79a"/><circle cx="132" cy="270" r="9" fill="#e7b37a"/><circle cx="150" cy="194" r="9" fill="#b493dc"/>
+        </g>
+        <circle cx="220" cy="252" r="60" fill="url(#flame)"/>
+        <path d="M220 214 C236 236 240 254 232 270 C228 278 212 278 208 270 C200 254 204 236 220 214 Z" fill="#fff1d2"/>
+        <path d="M220 232 C228 246 229 258 224 266 C221 270 219 270 216 266 C211 258 212 246 220 232 Z" fill="#f1c98a"/>
+      </g>
+      <path d="M30 440 L30 190 A190 190 0 0 1 410 190 L410 440" fill="none" stroke="#C9A063" stroke-width="2"/>
+    </svg>
+  </header>
+
+  <section id="convite">
+    <div class="card">
+      <p><strong>Imagina chegar a 1 de janeiro sem levar contigo o que pesou no ano que passou.</strong> Com o caminho revisto, os ciclos fechados e o novo ano já decidido, por ti, em Paz.</p>
+      <p>Há uma sala onde isso é possível. Chama-se a Sala do Conselho. De três em três meses, entramos lá juntos, na Presença dos Divinos Mestres do Conselho Cármico. A reunião de 30 de dezembro é a última do ano: é a do balanço, e a da escolha do que vem.</p>
+      <p>O Serão é um Workshop: um trabalho interior intensivo, numa só noite, com os Mestres a acompanhar-te em cada passo.</p>
+      <div class="teaching">
+        <p>«É uma revisão de vida completa que cada um está a fazer, com impacto direto no seu dia-a-dia… o seu passado, o seu presente e o seu futuro.»</p>
+        <cite>— Serão com o Conselho Cármico, setembro de 2026</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="conselho">
+    <div class="channel">
+      <div class="eyebrow" style="margin-bottom:16px">Ensinamento</div>
+      <p>«O Conselho Cármico é como se fosse um hub, uma central que congrega e conecta muitas valências cósmicas, de muitos conselhos, de muitos departamentos… <em>é de seres de misericórdia, de serviço, com os quais a gente pode contar.</em>»</p>
+      <cite>João Carlos Paliteiro · Serão com o Conselho Cármico, setembro de 2026</cite>
+    </div>
+  </section>
+
+  <section id="carma">
+    <div class="section-head">
+      <div class="eyebrow">Sem medo do carma</div>
+      <h2>Não é um tribunal. É misericórdia.</h2>
+    </div>
+    <div class="isnot">
+      <div class="yes">
+        <h3>O que é</h3>
+        <ul>
+          <li>Um Workshop: um trabalho interior intensivo, com os Mestres do Conselho Cármico</li>
+          <li>Uma reunião de serviço e misericórdia</li>
+          <li>Rever, com mentoria divina, as decisões, os acordos e as permissões antigas que já não te servem</li>
+          <li>Fechar ciclos e libertar vínculos cármicos de temas da tua vida</li>
+          <li>Tomar novas decisões, as tuas, para o novo ano</li>
+          <li>Ensinamentos e perguntas, para entenderes o que se passou</li>
+        </ul>
+      </div>
+      <div class="no">
+        <h3>O que não é</h3>
+        <ul>
+          <li>Um julgamento, nem um castigo pelo que fizeste</li>
+          <li>Alguém a decidir a tua vida por ti</li>
+          <li>Cortar com pessoas ou lugares de que gostas</li>
+          <li>Um curso com matéria para estudar</li>
+        </ul>
+      </div>
+    </div>
+    <div class="teaching">
+      <p>«Os conselhos da Luz acompanham, mentoriam, assistem, apoiam, ensinam, mas não decidem por nós.»</p>
+      <cite>— Serão com o Conselho Cármico, setembro de 2026</cite>
+    </div>
+    <p class="lead" style="margin-top:22px">«Libertar um vínculo cármico é pôr fim às obrigações cármicas à volta de um tema ou de uma área da vida. Não significa afastar pessoas ou lugares: significa que, daí em diante, essas relações passam a viver-se na Luz.»</p>
+  </section>
+
+  <section id="para-quem">
+    <div class="section-head">
+      <div class="eyebrow">Para ti, se…</div>
+      <h2>Talvez te reconheças aqui</h2>
+    </div>
+    <ul class="who">
+      <li>«Sinto que repito os mesmos padrões, ano após ano.»</li>
+      <li>«Há temas da minha vida que parecem presos e não sei porquê.»</li>
+      <li>«Quero fechar este ano com as contas em dia com a Luz.»</li>
+      <li>«Quero decidir o meu novo ano a partir da Presença, e não da pressa.»</li>
+      <li>«Já estive na Sala do Conselho e sinto a falta destas reuniões.»</li>
+      <li>«Nunca ouvi falar do Conselho Cármico, mas algo em mim reconhece este nome.»</li>
+    </ul>
+  </section>
+
+  <section id="serao">
+    <div class="section-head">
+      <div class="eyebrow">Como se vive</div>
+      <h2>Uma noite na Sala do Conselho</h2>
+      <p class="note">O Serão é canalizado: este é o fio da noite, não um horário fechado.</p>
+    </div>
+    <div class="flow">
+      <div class="step"><div class="n">1</div><div><h3>Entrar</h3><p>Entramos juntos na Sala do Conselho, na Presença dos Divinos Mestres e da Divina Presença, e reiteramos o nosso serviço a Deus.</p></div></div>
+      <div class="step"><div class="n">2</div><div><h3>Entregar</h3><p>Entregas ao Conselho o que trazes: pensamentos, julgamentos, sentimentos, preocupações. Ficas mais lev@ para o trabalho que se segue.</p></div></div>
+      <div class="step"><div class="n">3</div><div><h3>Rever e decidir</h3><p>Uma sessão de Divine Presence Healing™ em grupo e um tempo longo de trabalho interior, em que cada um, com a mentoria dos Mestres, revê, cura e decide <q>coisas diferentes para o seu presente e o seu futuro.</q></p></div></div>
+      <div class="step"><div class="n">4</div><div><h3>Escrever</h3><p>Escreves (ou desenhas) o que recebeste. A memória abre-se à medida da tua curiosidade: <q>os véus vão-se levantando, como que nuvens que vão-se dissipando.</q></p></div></div>
+      <div class="step"><div class="n">5</div><div><h3>Entender</h3><p>Partilhas, ensinamentos sobre a Vida, o carma e o teu Caminho e tempo para as tuas perguntas.</p></div></div>
+      <div class="step"><div class="n">6</div><div><h3>Selar o novo ano</h3><p>Proteção acrescida e preparação para os próximos três meses, para entrares em janeiro com o caminho aberto.</p></div></div>
+    </div>
+  </section>
+
+  <section id="soberania">
+    <div class="night">
+      <div class="eyebrow" style="margin-bottom:12px">Saímos outra pessoa</div>
+      <h2>Às vezes, nem damos por isso</h2>
+      <p style="text-align:center;max-width:620px;margin:14px auto 0">Muitas mudanças são tão naturais que, passado pouco tempo, já não nos lembramos de como éramos.</p>
+      <div class="teaching">
+        <p>«…nós saímos destas sessões transformados, somos outra pessoa, outro ser, temos uma outra vida, às vezes até sem nos apercebermos disso.»</p>
+        <cite>— Serão com o Conselho Cármico, setembro de 2026</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="frutos">
+    <div class="section-head">
+      <div class="eyebrow">Frutos</div>
+      <h2>O que pode mudar em ti</h2>
+      <p class="note">Cada pessoa tem o seu tempo. Não prometemos resultados: prometemos um trabalho verdadeiro, feito com a Presença.</p>
+    </div>
+    <ul class="benefits">
+      <li>Limpeza e libertação profundas</li>
+      <li>Ciclos cármicos fechados</li>
+      <li>Purificação emocional e mental</li>
+      <li>Mais clareza e discernimento</li>
+      <li>Mais Paz no dia-a-dia</li>
+      <li>Saberes pedir ajuda ao Conselho, em qualquer momento</li>
+    </ul>
+    <p class="lead" style="margin-top:18px">E não só para ti: este trabalho chega também a todos os que estão ligados a ti.</p>
+  </section>
+
+  <section id="mentores">
+    <div class="section-head">
+      <div class="eyebrow">Chancela Espiritual</div>
+      <h2>Na Sala do Conselho</h2>
+    </div>
+    <p class="mentors"><b>Divinos Mestres do Conselho Cármico</b> · <b>Divina Presença</b> · <b>Conselho dos Kumaras</b> · <b>Anciões dos Dias</b> · <b>Filhos Paradisíacos</b> · <b>Comandos Estelares</b></p>
+  </section>
+
+  <section id="bonus">
+    <div class="section-head">
+      <div class="eyebrow">Oferta</div>
+      <h2>Bónus Incluídos</h2>
+    </div>
+    <ul class="bonus-list">
+      <li><span class="ic">✦</span><span><b>Gravação completa do Serão</b>, para reveres ou para viveres mais tarde, se não puderes estar ao vivo</span></li>
+      <li><span class="ic">✦</span><span><b>Documento de decretos e exercícios</b>, para continuares o trabalho com o Conselho ao longo do novo ano</span></li>
+    </ul>
+  </section>
+
+  <section id="combo">
+    <div class="night">
+      <div class="eyebrow" style="margin-bottom:12px">Combo de Dezembro</div>
+      <h2>Fechar o ano na Luz</h2>
+      <p style="text-align:center;max-width:640px;margin:14px auto 0">Dois encontros, um só movimento. A 19 descansas na Presença, no Retiro do Solstício. A 30 revês o ano com o Conselho e decides o novo.</p>
+      <div class="combo-grid">
+        <div><div class="k">Sáb 19 dez · 6h</div><h3>Retiro do Solstício de Dezembro</h3><p>Descansar, regenerar e deixar a Luz regressar.</p></div>
+        <div class="plus">+</div>
+        <div><div class="k">Qua 30 dez · 4h</div><h3>Serão com o Conselho Cármico</h3><p>O ano em revista e o novo ano decidido a partir da Presença.</p></div>
+      </div>
+      <div class="teaching">
+        <p>«…a última reunião do Conselho Cármico… a última do ano, para fazer o balanço… o ano em revista: o que é que eu fiz bem, o que é que eu fiz mal… aquilo que eu quero repetir.»</p>
+        <cite>— Retiro do Solstício de Dezembro, 2025</cite>
+      </div>
+      <p style="text-align:center;margin:18px 0 0"><a class="btn" href="#precos">Quero os dois encontros</a></p>
+    </div>
+  </section>
+
+  <section id="precos">
+    <div class="section-head">
+      <div class="eyebrow">Investimento</div>
+      <h2>Preços</h2>
+      <p class="note">Quanto mais cedo, menor o valor. Cada valor desaparece sozinho quando termina o seu prazo.</p>
+    </div>
+    <div class="pgroup">
+      <div class="phead"><span class="pbadge">Serão</span><p class="ptitle">Serão com o Conselho Cármico</p><p class="pref">4 horas · valor normal 100€</p></div>
+      <div class="pricing" data-grid="serao" data-item="Serão com o Conselho Cármico (qua 30 dez)">
+        <div class="price-card" data-deadline="2026-12-26T23:59:59+00:00" data-price="80€" data-name="Early Bird" data-from="até 26 de dezembro">
+          <div class="tag">Early Bird</div><div class="amount">80€</div><div class="save">-20% · poupas 20€</div>
+          <div class="until">até sábado · 26 de dezembro</div>
+          <a class="buy-btn" href="#como-pagar">Garantir o meu lugar</a><div class="next">Próximo valor</div>
+        </div>
+        <div class="price-card" data-deadline="2026-12-30T12:00:00+00:00" data-price="100€" data-name="Preço normal" data-from="a partir de 27 de dezembro">
+          <div class="tag">Preço Normal</div><div class="amount">100€</div><div class="save">&nbsp;</div>
+          <div class="until">inscrições até quarta, 30 de dezembro, às 12h</div>
+          <a class="buy-btn" href="#como-pagar">Garantir o meu lugar</a><div class="next">Próximo valor</div>
+        </div>
+      </div>
+    </div>
+    <div class="pgroup">
+      <div class="phead"><span class="pbadge gold">Combo</span><p class="ptitle">Retiro + Serão com o Conselho Cármico</p><p class="pref">10 horas · em separado 250€</p></div>
+      <div class="pricing" data-grid="combo" data-item="Combo de Dezembro: Retiro (19 dez) + Serão com o Conselho Cármico (30 dez)">
+        <div class="price-card" data-deadline="2026-12-15T23:59:59+00:00" data-price="175€" data-name="Early Bird" data-from="até 15 de dezembro">
+          <div class="tag">Early Bird</div><div class="amount">175€</div><div class="save">poupas 75€</div>
+          <div class="until">até terça-feira · 15 de dezembro</div>
+          <a class="buy-btn" href="#como-pagar">Quero os dois</a><div class="next">Próximo valor</div>
+        </div>
+        <div class="price-card" data-deadline="2026-12-18T23:59:59+00:00" data-price="220€" data-name="Preço normal" data-from="a partir de 16 de dezembro">
+          <div class="tag">Preço Normal</div><div class="amount">220€</div><div class="save">poupas 30€</div>
+          <div class="until">até sexta, 18 de dezembro (véspera do Retiro)</div>
+          <a class="buy-btn" href="#como-pagar">Quero os dois</a><div class="next">Próximo valor</div>
+        </div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:16px">As inscrições no Serão fecham na quarta, 30 de dezembro, às 12h. O combo está disponível até à véspera do Retiro.</p>
+    <p class="closed-msg note" hidden>As inscrições para este Serão estão encerradas.</p>
+
+    <div class="friends">
+      <svg viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="42" fill="#fff" stroke="#c9a063"/><circle cx="32" cy="40" r="8" fill="#f1c98a"/><circle cx="58" cy="40" r="8" fill="#d6cbe6"/><path d="M18 66c3-10 10-14 14-14s11 4 14 14M44 66c3-10 10-14 14-14s11 4 14 14" fill="none" stroke="#5B4689" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <div>
+        <h3>Vem com amig@s</h3>
+        <p>Trazes <b>1 amig@</b>: pagas apenas metade da tua entrada.</p>
+        <p>Trazes <b>2 amig@s</b>: a tua entrada é gratuita.</p>
+        <p style="font-size:15px">Válido nos bilhetes avulsos (não nos combos), para amig@s que vêm pela primeira vez.</p>
+      </div>
+    </div>
+
+    <div class="grid2" style="margin-top:24px" id="como-pagar">
+      <div class="fine-card">
+        <h4>Como pagar</h4>
+        <p>Podes pagar por MB WAY ou transferência bancária. Ao tocares no botão, abre-se uma conversa comigo e envio-te os dados em privado.</p>
+        <a class="link" data-other href="#como-pagar">Pedir os dados de pagamento</a>
+      </div>
+      <div class="fine-card">
+        <h4>Depois da inscrição</h4>
+        <p>Recebes por email a ligação Zoom e algumas sugestões para preparares a tua noite na Sala do Conselho.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="quem">
+    <div class="section-head">
+      <div class="eyebrow">Quem conduz</div>
+      <h2>João Carlos Paliteiro</h2>
+    </div>
+    <div class="card">
+      <p>Ex-engenheiro e investigador científico, deixei a carreira académica para servir a Luz. Há mais de 22 anos que acompanho pessoas no seu Caminho, com mais de 16.000 atendimentos individuais, e criei mais de 50 cursos e retiros de evolução espiritual.</p>
+      <p>Sou criador do Divine Presence Healing™ e do Divine Light Mentoring™ e abri a BEYOND, a Casa onde hoje sirvo. Trabalho como Canal dos Mestres Ascensionados e da Hierarquia da Luz Divina, com uma linguagem simples e estruturada.</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="section-head">
+      <div class="eyebrow">Dúvidas</div>
+      <h2>Perguntas Frequentes</h2>
+    </div>
+    <details><summary>E se não puder estar ao vivo?</summary><p>Recebes a gravação completa do Serão, para o viveres quando puderes.</p></details>
+    <details><summary>Nunca trabalhei com o Conselho Cármico. Posso vir?</summary><p>Sim. O Serão é aberto a todos: a quem entra pela primeira vez na Sala do Conselho e a quem já lá vai há anos.</p></details>
+    <details><summary>Vou ser julgad@ pelo que fiz?</summary><p>Não. O Conselho Cármico é de misericórdia e de serviço. Acompanha, ensina e ajuda, mas não decide por ti: as decisões são sempre tuas.</p></details>
+    <details><summary>Libertar um vínculo cármico é afastar-me de alguém?</summary><p>Não. Significa pôr fim às obrigações cármicas à volta de um tema. As relações continuam, se assim o quiseres, mas passam a viver-se na Luz.</p></details>
+    <details><summary>Preciso de ter feito o Retiro do Solstício?</summary><p>Não. Cada encontro vive-se por si. Juntos, formam um só movimento: descansar a 19 e decidir a 30.</p></details>
+    <details><summary>Posso vir com amigos?</summary><p>Sim, e com vantagem: trazes 1 amig@ e pagas metade; trazes 2 e a tua entrada é gratuita. Vale nos bilhetes avulsos, para amig@s que vêm pela primeira vez.</p></details>
+    <details><summary>Até quando me posso inscrever?</summary><p>No Serão, até quarta, 30 de dezembro, às 12h. No combo, até sexta, 18 de dezembro.</p></details>
+    <details><summary>Isto substitui tratamento médico ou psicológico?</summary><p>Não. É um trabalho espiritual, complementar. Não interrompas nenhum tratamento nem acompanhamento.</p></details>
+  </section>
+
+  <section id="cta">
+    <div class="cta">
+      <div class="eyebrow" style="margin-bottom:10px">O próximo passo</div>
+      <h2>Se sentes este chamamento, escuta-o.</h2>
+      <p class="lead" style="margin-top:12px">«Calma, confiança, com total empoderamento, porque cada um de nós está no comando de si, da sua vida, do seu caminho, das suas decisões.»</p>
+      <a class="btn" href="#precos">Quero o meu lugar no Conselho</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="sig">Até logo, em Unidade e em Luz. Um Abraço, João</div>
+    <p class="meta">BEYOND · com João Carlos Paliteiro · Instagram @joao_carlos_paliteiro</p>
+    <p class="meta">Trabalho espiritual de natureza complementar. Não substitui diagnóstico nem tratamento médico ou psicológico, nem garante resultados específicos.</p>
+    <p class="meta">© BEYOND · Todos os direitos reservados. Divine Presence Healing™. As práticas do Serão são exclusivas dos inscritos.</p>
+    <img src="logo-horizontal.png" alt="BEYOND">
+  </footer>
+</div>
+<script>
+{
+/* Pagamento por MB WAY ou transferência, em privado. A ligação fica por definir com o João:
+   o número não pode ir para a página sem o "sim" dele (a exceção wa.me só existe para NÓS SOMOS e Terapias).
+   Quando ele decidir, basta preencher WHATS (ex.: "351…") e os botões passam a abrir a conversa com a mensagem pronta. */
+const WHATS = "351933416434"; /* autorizado pelo João a 24 nov 2026 */
+const wa = t => WHATS ? "https://wa.me/" + WHATS + "?text=" + encodeURIComponent(t) : "#como-pagar";
+const ext = (a,h) => { if(!a) return; a.href=h; if (WHATS){ a.target="_blank"; a.rel="noopener"; } };
+const now = new Date(); let any = false, firstPrice = "", firstItem = "";
+document.querySelectorAll("[data-grid]").forEach(grid=>{
+  let first = null;
+  grid.querySelectorAll(".price-card").forEach(card=>{
+    if (now > new Date(card.dataset.deadline)) { card.classList.add("expired"); return; }
+    if (!first) { first = card; card.classList.add("featured"); }
+    else { card.classList.add("later"); if (card.dataset.from) card.querySelector(".until").textContent = card.dataset.from; }
+    ext(card.querySelector(".buy-btn"), wa("Olá João! Quero o meu lugar: " + grid.dataset.item + ", a " + card.dataset.price + " (" + card.dataset.name + "). Podes enviar-me os dados para pagar?"));
+  });
+  if (first) { any = true; if (!firstPrice){ firstPrice = first.dataset.price; firstItem = grid.dataset.item; } }
+  else grid.closest(".pgroup").hidden = true;
+});
+const closed = document.querySelector(".closed-msg");
+if (!any && closed) closed.hidden = false;
+ext(document.querySelector("[data-other]"), wa("Olá João! Quero inscrever-me: " + firstItem + (firstPrice ? " (" + firstPrice + ")" : "") + ". Podes enviar-me os dados para pagar?"));
+}
+
+</script>
+</body>
+</html>
